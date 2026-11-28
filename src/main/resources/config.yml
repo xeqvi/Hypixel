@@ -16,3 +16,5 @@ lobby-servers:
 
 spawn:
   world: "world"
+
+# nothing.
